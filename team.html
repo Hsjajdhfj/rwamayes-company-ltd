@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Team - RWAMAYESI COMPANY LTD</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* ===== Global Styles ===== */
+*{margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif;}
+body{color:#333; background:#f9f9f9;}
+.container{width:90%; max-width:1200px; margin:auto;}
+
+/* ===== Header ===== */
+header{background:#f8b400; padding:15px 0; position:sticky; top:0; z-index:1000;}
+header nav{display:flex; justify-content:space-between; align-items:center;}
+header nav h1{color:#fff;}
+header nav ul{display:flex; gap:20px; list-style:none;}
+header nav ul li a{color:#fff; font-weight:bold; transition:0.3s;}
+header nav ul li a:hover{color:#333;}
+
+/* ===== Team Section ===== */
+#team{
+    padding:100px 0; 
+    text-align:center;
+    color:#fff;
+    position:relative;
+    background: url('teamm.jpg') center center/cover no-repeat;
+}
+#team::before{
+    content:"";
+    position:absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.5); /* dark overlay to make text readable */
+    z-index:0;
+}
+#team h2{
+    color:#f8b400; 
+    margin-bottom:50px; 
+    font-size:2.8rem;
+    position:relative; 
+    z-index:1;
+}
+.team{
+    display:grid; 
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); 
+    gap:30px;
+    position:relative; 
+    z-index:1;
+}
+
+/* Team Member Card */
+.team-member{
+    background:rgba(255,255,255,0.95); 
+    border-radius:15px; 
+    overflow:hidden; 
+    box-shadow:0 5px 15px rgba(0,0,0,0.2); 
+    transition:transform 0.3s; 
+    position:relative; 
+    color:#333;
+    opacity:0; /* start hidden for scroll animation */
+    transform: translateY(30px);
+}
+.team-member.show{
+    opacity:1;
+    transform: translateY(0);
+    transition: all 0.8s ease-out;
+}
+.team-member:hover{transform:translateY(-10px);}
+.team-member img{width:100%; height:300px; object-fit:cover;}
+.team-member h3{margin:15px 0 5px;}
+.team-member p{color:#555; padding:0 15px 15px; font-size:0.95rem; font-weight:500;}
+
+/* Hover overlay with social links */
+.team-member .overlay{
+    position:absolute; 
+    top:0; left:0; 
+    width:100%; height:100%; 
+    background:rgba(248,180,0,0.85); 
+    display:flex; 
+    align-items:center; 
+    justify-content:center; 
+    gap:15px; 
+    opacity:0; 
+    transition:opacity 0.3s; 
+    border-radius:15px;
+}
+.team-member:hover .overlay{opacity:1;}
+.overlay a{color:#fff; font-size:1.2rem; transition:0.3s;}
+.overlay a:hover{color:#333;}
+
+/* Footer */
+footer{background:#222; color:#fff; text-align:center; padding:30px 0; margin-top:50px;}
+footer a{color:#f8b400; margin:0 10px;}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="container">
+        <nav>
+            <h1>RWAMAYESI COMPANY LTD</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="delivery.html">Delivery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- Team Section -->
+<section id="team">
+    <div class="container">
+        <h2>Meet Our Team</h2>
+        <div class="team">
+
+            <!-- Investor -->
+            <div class="team-member">
+                <img src="back.jpg" alt="John Doe - Investor">
+                <div class="overlay">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <h3>John Doe</h3>
+                <p>Investor – Guides company growth and strategy</p>
+            </div>
+
+            <!-- Depot Manager -->
+            <div class="team-member">
+                <img src="bak.jpg" alt="Jane Smith - Depot Manager">
+                <div class="overlay">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <h3>Jane Smith</h3>
+                <p>Depot Manager – Ensures smooth warehouse operations</p>
+            </div>
+
+            <!-- Depot Manager -->
+            <div class="team-member">
+                <img src="bak.jpg" alt="Jane Smith - Depot Manager">
+                <div class="overlay">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <h3>Jane Smith</h3>
+                <p>Depot Manager – Ensures smooth warehouse operations</p>
+            </div>
+
+            <!-- Store Manager -->
+            <div class="team-member">
+                <img src="back.jpg" alt="Mark Johnson - Store Manager">
+                <div class="overlay">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <h3>Mark Johnson</h3>
+                <p>Store Manager – Oversees inventory and product quality</p>
+            </div>
+
+            <!-- Drivers -->
+            <div class="team-member">
+                <img src="bak.jpg" alt="Company Drivers">
+                <div class="overlay">
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <h3>Drivers</h3>
+                <p>Responsible for timely deliveries to customers</p>
+            </div>
+
+            <!-- Sales Team -->
+            <div class="team-member">
+                <img src="back.jpg" alt="Sales Team">
+                <div class="overlay">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <h3>Sales Team</h3>
+                <p>Connecting with customers and promoting products</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2025 RWAMAYESI COMPANY LTD | All Rights Reserved</p>
+</footer>
+
+<script>
+// Intersection Observer for scroll animation
+const teamMembers = document.querySelectorAll('.team-member');
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    });
+}, {threshold: 0.2});
+
+teamMembers.forEach(member => { observer.observe(member); });
+</script>
+
+</body>
+</html>

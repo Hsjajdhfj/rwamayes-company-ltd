@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - RWAMAYESI COMPANY LTD</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* 🎨 Global Resets and Typography */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary-color: #004d99; /* Deep Blue - Corporate feel */
+    --secondary-color: #ff9900; /* Amber/Orange - Accent */
+    --text-dark: #333;
+    --text-light: #f4f4f4;
+    --background-light: #ffffff;
+    --background-off-white: #f9f9f9;
+    --border-color: #ddd;
+    --shadow-light: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--background-light);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+h1, h2, h3 {
+    margin-bottom: 0.5em;
+    color: var(--primary-color);
+}
+
+h1 { font-size: 2.5em; }
+h2 { font-size: 2em; text-align: center; }
+h3 { font-size: 1.5em; }
+
+/* --- Header and Navigation --- */
+header {
+    background-color: var(--background-light);
+    border-bottom: 3px solid var(--primary-color); /* Stronger professional line */
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow-light);
+}
+
+header h1 {
+    margin-left: 5%;
+    font-size: 1.5em;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin-right: 5%;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-dark);
+    padding: 15px 15px;
+    display: block;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border-radius: 4px;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    text-align: center;
+    padding: 80px 20px;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    color: var(--text-light);
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    font-weight: 300;
+}
+
+/* --- Contact Section --- */
+#contact {
+    padding: 40px 0;
+}
+
+#contact h2 {
+    margin-bottom: 30px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+#contact h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--secondary-color);
+    margin: 0 auto;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr; 
+    gap: 40px;
+    margin-bottom: 40px;
+    background-color: var(--background-off-white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+}
+
+/* Contact Information Styling */
+.contact-info {
+    padding-right: 20px;
+    border-right: 1px solid var(--border-color);
+}
+
+.contact-info h3 {
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    display: flex;
+    align-items: flex-start;
+}
+
+.contact-info i {
+    color: var(--secondary-color);
+    margin-right: 15px;
+    font-size: 1.2em;
+    padding-top: 3px;
+    min-width: 25px; 
+}
+
+/* Contact Form Styling */
+.contact-form h3 {
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.contact-form form input[type="text"],
+.contact-form form input[type="email"],
+.contact-form form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-form form input:focus,
+.contact-form form textarea:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 5px rgba(255, 153, 0, 0.5);
+    outline: none;
+}
+
+.contact-form form textarea {
+    resize: vertical;
+}
+
+.contact-form form button[type="submit"] {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.contact-form form button[type="submit"]:hover {
+    background-color: #003366; 
+    transform: translateY(-2px);
+}
+
+/* Map Styling */
+.map {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow-light);
+    margin-top: 30px;
+}
+
+.map iframe {
+    display: block;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--text-dark); 
+    color: var(--text-light);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer a {
+    color: var(--secondary-color);
+    margin: 0 10px;
+    font-size: 1.5em;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: var(--text-light);
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 0;
+    }
+
+    header h1 {
+        margin: 0 0 10px 0;
+    }
+
+    nav ul {
+        margin: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li a {
+        padding: 8px 10px;
+        font-size: 0.9em;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .contact-wrapper {
+        grid-template-columns: 1fr; /* Stack on smaller screens */
+    }
+
+    .contact-info {
+        border-right: none;
+        padding-right: 0;
+        margin-bottom: 30px;
+        border-bottom: 1px solid var(--border-color);
+        padding-bottom: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    nav ul {
+        flex-direction: column;
+    }
+    nav ul li a {
+        text-align: center;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>RWAMAYESI COMPANY LTD</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="delivery.html">Delivery</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Contact Us</h1>
+        <p>We’d love to hear from you. Get in touch today!</p>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container">
+        <h2>Get in Touch</h2>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Company Information</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Kamwokya, Kampala, Uganda</p>
+                <p><i class="fas fa-phone"></i> +256 709 421 564/ +256 741 487 048</p>
+                <p><i class="fas fa-envelope"></i> mugishajjohn@gmail.co.ug</p>
+                <p><i class="fas fa-clock"></i> Mon - Sat: 8:00 AM - 6:00 PM | Sunday: Closed</p>
+            </div>
+
+            <div class="contact-form">
+                <h3>Send Us a Message</h3>
+                <form action="submit_message.php" method="post">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <input type="text" name="subject" placeholder="Subject">
+                    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="map">
+            <iframe 
+                src="https://www.google.com/maps?q=Kamwokya,+Kampala,+Uganda&output=embed"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 RWAMAYESI COMPANY LTD | All Rights Reserved</p>
+    <p>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+    </p>
+</footer>
+
+</body>
+</html>
