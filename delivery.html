@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delivery Routes & Scheduling - RWAMAYESI COMPANY LTD</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* ===== Global Reset ===== */
+*{margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif;}
+body{background:#f9f9f9; color:#333; scroll-behavior:smooth;}
+a{text-decoration:none; color:inherit;}
+.container{width:90%; max-width:1200px; margin:auto;}
+section{padding:100px 0;}
+
+/* ===== Header ===== */
+header{
+    position:fixed; top:0; left:0; right:0; z-index:1000;
+    height:65px; background:rgba(248,180,0,0.95);
+    display:flex; align-items:center; justify-content:space-between;
+    padding:0 20px; box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+header h1{color:#fff; font-size:1.6rem;}
+header ul{display:flex; list-style:none; gap:20px;}
+header ul li a{color:#fff; font-weight:500; transition:0.3s;}
+header ul li a:hover{color:#000; background:#fff; padding:8px 15px; border-radius:30px;}
+
+/* ===== Hero Section ===== */
+.hero{
+    height:60vh;
+    background:url('drink.png') center/cover no-repeat;
+    display:flex; align-items:center; justify-content:center;
+    text-align:center; color:#fff; position:relative;
+}
+.hero div{
+    background:rgba(0,0,0,0.45);
+    padding:30px 40px; border-radius:15px;
+}
+.hero h1{font-size:3rem; margin-bottom:15px;}
+.hero p{font-size:1.2rem;}
+
+/* ===== Delivery Section ===== */
+#delivery h2{text-align:center; font-size:2.5rem; color:#f8b400; margin-bottom:30px;}
+#delivery p{text-align:center; max-width:800px; margin:0 auto 40px; color:#555; font-size:1.1rem; line-height:1.8;}
+
+table{
+    width:100%; border-collapse:collapse; background:#fff; border-radius:10px; overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+th, td{
+    padding:15px; text-align:left; border-bottom:1px solid #ddd; font-size:1rem;
+}
+th{background:#f8b400; color:#fff; text-align:center;}
+td:first-child{font-weight:bold; color:#333;}
+tr:hover{background:#fef4e4; transition:0.3s;}
+tr:last-child td{border-bottom:none;}
+
+/* ===== Footer ===== */
+footer{
+    background:#222; color:#fff; text-align:center; padding:40px 0;
+    font-size:0.9rem; letter-spacing:0.5px;
+}
+footer a{color:#f8b400; margin:0 10px; font-size:1.2rem;}
+footer a:hover{color:#fff;}
+
+/* ===== Responsive ===== */
+@media(max-width:768px){
+    header ul{display:none;}
+    .hero h1{font-size:2rem;}
+    .hero p{font-size:1rem;}
+    table, th, td{font-size:0.9rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header>
+    <h1>RWAMAYESI COMPANY LTD</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="delivery.html" class="active">Delivery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ===== Hero Section ===== -->
+<section class="hero">
+    <div>
+        <h1>Delivery Routes & Scheduling</h1>
+        <p>Reliable delivery services across Uganda — on time, every time.</p>
+    </div>
+</section>
+
+<!-- ===== Delivery Schedule ===== -->
+<section id="delivery">
+    <div class="container">
+        <h2>Our Delivery Plan</h2>
+        <p>We deliver quality products efficiently across Uganda with well-organized routes and schedules.</p>
+        
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Route / Areas Covered</th>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>Kamwokya, Kololo, Ntinda</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>Makerere, Kanyanya, Kawempe</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>Nakasero, Bugolobi, Bugembe</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>Bwaise, Nakawa, Muyenga</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>Rubaga, Nateete, Kibuye</td>
+            </tr>
+            <tr>
+                <td>Saturday</td>
+                <td>Entebbe Road, Mpigi, Kajjansi</td>
+            </tr>
+            <tr style="background:#f3f3f3;">
+                <td>Sunday</td>
+                <td><strong>No Deliveries (Day Off)</strong></td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+    <p>© 2025 RWAMAYESI COMPANY LTD | All Rights Reserved</p>
+    <p>
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+    </p>
+</footer>
+
+</body>
+</html>
